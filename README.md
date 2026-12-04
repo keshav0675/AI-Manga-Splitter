@@ -36,6 +36,8 @@ AI Manga Splitter uses a Vision Language Model (VLM) to understand manga pages v
 | ZIPFile | Lossless CBZ extraction |
 | Google Colab | GPU computing |
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/keshav0675/AI-Manga-Splitter/blob/main/Manga_Splitter.ipynb)
+
 ## System Architecture
 
 CBZ Volumes → Image Extraction → Qwen Vision Analysis → Chapter Detection → Sequence Validation → Missing Chapter Recovery → End-Matter Detection → Human Review → CBZ Export
